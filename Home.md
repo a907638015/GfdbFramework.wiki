@@ -1,1 +1,1 @@
-使用方式请参考 README.md，QQ交流群：169381062
+使用方式请参考 [README.md](/GfdbFramework.Test/Entities)，QQ交流群：169381062
