@@ -1,1 +1,0 @@
-使用方式请参考 [README.md](../blob/master/README.md)，QQ交流群：169381062
